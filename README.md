@@ -1,9 +1,10 @@
 # SCUM 快速制作 Mod
 
-## 发布包
 ## 下载
 
 [下载最新版模组（ZIP）](https://github.com/shisanliuli/scum-quick-crafting-mod/releases/latest/download/SCUM-Quick-Crafting.zip) · [所有版本与校验信息](https://github.com/shisanliuli/scum-quick-crafting-mod/releases/latest)
+
+## 发布包
 
 `快速制作.zip` 包含 `pakchunk907-快速制作_P.pak`。Mod 将 260 个带明确制作时长的物品制作配方统一减半。原本每个技能档都是 6 秒的配方，修改后每档都是 3 秒。原配方档位间的时长差异会保留。
 
@@ -18,4 +19,5 @@
 ## 验证状态
 
 发布包已通过 PAK 目录与资产读写校验。游戏内制作计时尚未实测。
+
 
