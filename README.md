@@ -2,7 +2,7 @@
 
 ## 下载
 
-[Download the mod ZIP from Releases](https://github.com/shisanliuli/scum-quick-crafting-mod/releases/latest/download/SCUM-Quick-Crafting.zip) | [Release notes](https://github.com/shisanliuli/scum-quick-crafting-mod/releases/latest)
+[从 Releases 下载模组 ZIP](https://github.com/shisanliuli/scum-quick-crafting-mod/releases/latest/download/SCUM-Quick-Crafting.zip) · [查看版本说明](https://github.com/shisanliuli/scum-quick-crafting-mod/releases/latest)
 
 ## 发布包
 
