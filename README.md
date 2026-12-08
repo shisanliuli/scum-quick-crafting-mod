@@ -2,7 +2,7 @@
 
 ## 下载
 
-[下载最新版模组（ZIP）](https://github.com/shisanliuli/scum-quick-crafting-mod/releases/latest/download/SCUM-Quick-Crafting.zip) · [所有版本与校验信息](https://github.com/shisanliuli/scum-quick-crafting-mod/releases/latest)
+[直接下载模组 ZIP](https://raw.githubusercontent.com/shisanliuli/scum-quick-crafting-mod/main/%E5%BF%AB%E9%80%9F%E5%88%B6%E4%BD%9C.zip) · [查看仓库中的发布包](https://github.com/shisanliuli/scum-quick-crafting-mod/blob/main/%E5%BF%AB%E9%80%9F%E5%88%B6%E4%BD%9C.zip)
 
 ## 发布包
 
@@ -19,5 +19,6 @@
 ## 验证状态
 
 发布包已通过 PAK 目录与资产读写校验。游戏内制作计时尚未实测。
+
 
 
